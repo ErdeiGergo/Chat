@@ -6,7 +6,7 @@ const Sender = () => {
 
     const sendMessage = () => {
         if (message.length > 0)
-            sendPostMessage("Geri", message)
+            sendPostMessage("Forum boy", message)
     }
 
     return (
